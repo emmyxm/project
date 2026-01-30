@@ -26,7 +26,7 @@ button {
 }
 
 .book-section {
-  display: none;
+  display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
@@ -40,22 +40,37 @@ button {
   background: #fff;
   width: 250px;
   padding: 1em;
+  margin: 1em;
   gap: 10px;
   border-radius: 6px;
 }
 
+.head {
+  position: relative;
+  left: 25%;
+  font-size: 28px;
+  font-weight: 700;
+}
+
 .form-container {
-  display: none;
+  display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   position: fixed;
   top: 40%;
-  left: 40%;
+  left: 20%;
+  bottom: 50%;
+  transform: translateY(-800%);
+  transition: transform 0.6s ease;
+}
+
+.form-container.active {
+  transform: translateY(0);
 }
 
 form {
-  background: #fff;
+  background: white;
   padding: 2rem;
   margin: 1rem;
   width: 300px;
@@ -79,4 +94,23 @@ form .details {
 
 .input {
   padding-left: 0.5em;
+}
+
+.checkboxes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+button.read-status {
+  color: white;
+  background: green;
 }
